@@ -5,7 +5,7 @@
 	"map_file": "MimiStation.dmm",
 	"give_players_hooks": 1,
 	"shuttles": {
-		"cargo": "cargo_box",
+		"cargo": "cargo_mimi",
 		"ferry": "ferry_fancy",
 		"whiteship": "whiteship_tram",
 		"emergency": "emergency_tram"
