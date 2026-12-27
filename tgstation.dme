@@ -7277,6 +7277,7 @@
 #include "troutstation\code\datums\status_effects\buffs\food\speech.dm"
 #include "troutstation\code\game\machinery\computer\orders\order_items\cook\order_reagents.dm"
 #include "troutstation\code\game\objects\effects\decals\cleanable\misc.dm"
+#include "troutstation\code\game\objects\items\mahjong.dm"
 #include "troutstation\code\game\objects\items\pinpointer.dm"
 #include "troutstation\code\game\objects\items\plushes.dm"
 #include "troutstation\code\game\objects\items\devices\scanners\relic_analyzer.dm"
