@@ -308,6 +308,47 @@
 	desc = "Seems to contain a FUCKTON of Mahjong tiles. God theres so many... but hey! It contains everything you'll need to play a game. Assembly required."
 	storage_type = /datum/storage/mahjong
 
+/obj/item/storage/briefcase/mahjong/PopulateContents()
+	for(var/x in 1 to 4)
+		new /obj/item/stack/mahjong/p1(src)
+		new /obj/item/stack/mahjong/p2(src)
+		new /obj/item/stack/mahjong/p3(src)
+		new /obj/item/stack/mahjong/p4(src)
+		new /obj/item/stack/mahjong/p6(src)
+		new /obj/item/stack/mahjong/p7(src)
+		new /obj/item/stack/mahjong/p8(src)
+		new /obj/item/stack/mahjong/p9(src)
+		new /obj/item/stack/mahjong/s1(src)
+		new /obj/item/stack/mahjong/s2(src)
+		new /obj/item/stack/mahjong/s3(src)
+		new /obj/item/stack/mahjong/s4(src)
+		new /obj/item/stack/mahjong/s6(src)
+		new /obj/item/stack/mahjong/s7(src)
+		new /obj/item/stack/mahjong/s8(src)
+		new /obj/item/stack/mahjong/s9(src)
+		new /obj/item/stack/mahjong/m1(src)
+		new /obj/item/stack/mahjong/m2(src)
+		new /obj/item/stack/mahjong/m3(src)
+		new /obj/item/stack/mahjong/m4(src)
+		new /obj/item/stack/mahjong/m6(src)
+		new /obj/item/stack/mahjong/m7(src)
+		new /obj/item/stack/mahjong/m8(src)
+		new /obj/item/stack/mahjong/m9(src)
+		new /obj/item/stack/mahjong/we(src)
+		new /obj/item/stack/mahjong/ws(src)
+		new /obj/item/stack/mahjong/ww(src)
+		new /obj/item/stack/mahjong/wn(src)
+		new /obj/item/stack/mahjong/dw(src)
+		new /obj/item/stack/mahjong/dg(src)
+		new /obj/item/stack/mahjong/dr(src)
+	for(var/x in 1 to 3)
+		new /obj/item/stack/mahjong/p5(src)
+		new /obj/item/stack/mahjong/s5(src)
+		new /obj/item/stack/mahjong/m5(src)
+	new /obj/item/stack/mahjong/red/p5(src)
+	new /obj/item/stack/mahjong/red/s5(src)
+	new /obj/item/stack/mahjong/red/m5(src)
+
 /datum/storage/mahjong
 	max_total_storage = 136
 	max_slots = 37
@@ -317,11 +358,37 @@
 	. = ..()
 	set_holdable(/obj/item/stack/mahjong)
 
+// tile rack
+
+/obj/item/storage/fancy/mahjong_rack
+	name = "mahjong tile rack"
+	desc = "Nice rack! For holding your Mahjong hand."
+	icon = 'troutstation/icons/obj/toys/mahjong.dmi'
+	icon_state = "rack0" // mapping image
+	base_icon_state = "rack"
+	inhand_icon_state = null
+	custom_materials = list(/datum/material/wood = SHEET_MATERIAL_AMOUNT)
+	contents_tag = "tile"
+	open_status = FANCY_CONTAINER_ALWAYS_OPEN
+	has_open_closed_states = FALSE
+
+/obj/item/storage/fancy/mahjong_rack/examine(mob/user)
+	. = ..()
+	. += span_notice("You think you can reveal your tiles with Alt-Right-click.")
+
+// /obj/item/storage/fancy/mahjong_rack/click_alt(mob/user)
+// 	to_chat(????, span_notice("[user] flips the tile rack, revealing the tiles:"))
+	// how do you read contents and then print it to chat
+
+/datum/storage/mahjong_rack
+	max_slots = 14
+
+/datum/storage/egg_box/New(atom/parent, max_slots, max_specific_storage, max_total_storage, rustle_sound, remove_rustle_sound)
+	. = ..()
+	set_holdable(/obj/item/stack/mahjong)
 
 // to do:
-// buyable case of tiles
 // the mahjong gun
-// mahjong table?
-// make edible
-// tile case (holds the full 136 tiles)
+// mahjong table ?
+// make edible ?
 // tile rack (holds 14 tiles total)
