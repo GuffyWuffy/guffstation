@@ -5,15 +5,15 @@
 	amount = 1
 	max_amount = 4
 	material_type = /datum/material/plastic
-	AddElement(/datum/element/floor_placeable)
-	var/tile_name
-	var/tile_face
-	var/tile_desc
+	var/tile_name = "fake Mahjong tile"
+	var/tile_face = "dw"
+	var/tile_desc = "This... seems to be a fake tile"
 
 /obj/item/stack/mahjong/Initialize(mapload)
 	name = tile_name
 	icon_state = tile_face
 	desc = tile_desc
+	AddElement(/datum/element/floor_placeable)
 
 /obj/item/stack/mahjong/proc/flip_tile(mob/living/user)
 	if(icon_state=="back")
@@ -173,7 +173,7 @@
 
 /obj/item/stack/mahjong/m2
 	tile_name = "2 Man"
-	tile_desc = "A 2 Man (or 2 character) Mahjong tile. Chilling in the dead wall, five tiles deep 'cause they're ura dora.""
+	tile_desc = "A 2 Man (or 2 character) Mahjong tile. Chilling in the dead wall, five tiles deep 'cause they're ura dora."
 	tile_face = "m2"
 	throwforce = 0.2
 	force = 0.2
@@ -376,8 +376,9 @@
 	. = ..()
 	. += span_notice("You think you can reveal your tiles with Alt-Right-click.")
 
-// /obj/item/storage/fancy/mahjong_rack/click_alt(mob/user)
-// 	to_chat(????, span_notice("[user] flips the tile rack, revealing the tiles:"))
+/obj/item/storage/fancy/mahjong_rack/click_alt(mob/user)
+	user.visible_message(span_notice("[user] flips the tile rack, revealing the tiles:"))
+	user.visible_message(contents[1])
 	// how do you read contents and then print it to chat
 
 /datum/storage/mahjong_rack
