@@ -14,7 +14,7 @@
 	id = "shuttleflash"
 	},
 /turf/open/floor/mineral/plastitanium/red,
-/area/shuttle/escape)
+/area/shuttle/escape/brig)
 "aX" = (
 /obj/structure/chair/comfy/shuttle{
 	dir = 8
@@ -168,7 +168,7 @@
 	},
 /obj/effect/mapping_helpers/airlock/access/all/security/general,
 /turf/open/floor/mineral/plastitanium/red,
-/area/shuttle/escape)
+/area/shuttle/escape/brig)
 "rI" = (
 /obj/structure/chair/comfy/shuttle{
 	dir = 4
@@ -274,11 +274,11 @@
 /area/shuttle/escape)
 "xm" = (
 /turf/open/floor/mineral/plastitanium,
-/area/shuttle/escape)
+/area/shuttle/escape/brig)
 "xw" = (
 /obj/machinery/camera/autoname/directional/east,
 /turf/open/floor/mineral/plastitanium/red,
-/area/shuttle/escape)
+/area/shuttle/escape/brig)
 "yj" = (
 /obj/structure/window/reinforced/spawner/directional/west{
 	pixel_x = -4
@@ -325,7 +325,7 @@
 	},
 /obj/item/radio/intercom/directional/west,
 /turf/open/floor/mineral/plastitanium/red,
-/area/shuttle/escape)
+/area/shuttle/escape/brig)
 "Bm" = (
 /obj/structure/closet/emcloset,
 /obj/machinery/vitals_reader/advanced/directional/west,
@@ -334,7 +334,7 @@
 "BM" = (
 /obj/machinery/light/dim/directional/east,
 /turf/open/floor/mineral/plastitanium/red,
-/area/shuttle/escape)
+/area/shuttle/escape/brig)
 "BT" = (
 /obj/structure/railing/corner{
 	dir = 1
@@ -346,7 +346,7 @@
 /obj/machinery/computer/records/security,
 /obj/machinery/light/dim/directional/north,
 /turf/open/floor/mineral/plastitanium/red,
-/area/shuttle/escape)
+/area/shuttle/escape/brig)
 "CL" = (
 /obj/structure/sign/warning/vacuum/directional/west,
 /turf/open/floor/mineral/titanium,
@@ -513,13 +513,13 @@
 	},
 /obj/machinery/light/dim/directional/south,
 /turf/open/floor/mineral/plastitanium,
-/area/shuttle/escape)
+/area/shuttle/escape/brig)
 "Ka" = (
 /obj/structure/chair/comfy/shuttle{
 	dir = 8
 	},
 /turf/open/floor/mineral/plastitanium/red,
-/area/shuttle/escape)
+/area/shuttle/escape/brig)
 "Ku" = (
 /obj/structure/railing/corner{
 	dir = 1
@@ -550,7 +550,7 @@
 	},
 /obj/effect/mapping_helpers/airlock/access/all/security/general,
 /turf/open/floor/mineral/titanium,
-/area/shuttle/escape)
+/area/shuttle/escape/brig)
 "Ll" = (
 /obj/machinery/wall_healer/free/directional/north,
 /turf/open/floor/mineral/titanium,
@@ -755,7 +755,7 @@
 	},
 /obj/structure/reagent_dispensers/wall/peppertank/directional/west,
 /turf/open/floor/mineral/plastitanium/red,
-/area/shuttle/escape)
+/area/shuttle/escape/brig)
 "Tz" = (
 /obj/machinery/computer/crew,
 /turf/open/floor/mineral/titanium,
@@ -802,7 +802,7 @@
 	id = "shuttleflash"
 	},
 /turf/open/floor/mineral/plastitanium/red,
-/area/shuttle/escape)
+/area/shuttle/escape/brig)
 "VP" = (
 /obj/structure/table,
 /obj/item/restraints/handcuffs{
@@ -820,7 +820,7 @@
 "Wr" = (
 /obj/structure/chair,
 /turf/open/floor/mineral/plastitanium/red,
-/area/shuttle/escape)
+/area/shuttle/escape/brig)
 "Wx" = (
 /obj/machinery/camera/autoname/directional/south,
 /turf/open/floor/mineral/titanium,
@@ -861,7 +861,7 @@
 /area/shuttle/escape)
 "Zv" = (
 /turf/open/floor/mineral/plastitanium/red,
-/area/shuttle/escape)
+/area/shuttle/escape/brig)
 "ZB" = (
 /turf/closed/mineral/asteroid/porous,
 /area/shuttle/escape)
