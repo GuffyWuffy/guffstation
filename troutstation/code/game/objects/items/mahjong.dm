@@ -41,12 +41,18 @@
 	throwforce = 0.1
 	force = 0.1
 
+/obj/item/stack/mahjong/p1/start
+	amount = 4
+
 /obj/item/stack/mahjong/p2
 	tile_name = "2 Pin"
 	tile_desc = "A 2 Pin (or 2 dot) Mahjong tile. Split!!"
 	tile_face = "p2"
 	throwforce = 0.2
 	force = 0.2
+
+/obj/item/stack/mahjong/p2/start
+	amount = 4
 
 /obj/item/stack/mahjong/p3
 	tile_name = "3 Pin"
@@ -55,12 +61,18 @@
 	throwforce = 0.3
 	force = 0.3
 
+/obj/item/stack/mahjong/p3/start
+	amount = 4
+
 /obj/item/stack/mahjong/p4
 	tile_name = "4 Pin"
 	tile_desc = "A 4 Pin (or 4 dot) Mahjong tile."
 	tile_face = "p4"
 	throwforce = 0.4
 	force = 0.4
+
+/obj/item/stack/mahjong/p4/start
+	amount = 4
 
 /obj/item/stack/mahjong/p5
 	tile_name = "5 Pin"
@@ -69,12 +81,18 @@
 	throwforce = 0.5
 	force = 0.5
 
+/obj/item/stack/mahjong/p5/start
+	amount = 3
+
 /obj/item/stack/mahjong/p6
 	tile_name = "6 Pin"
 	tile_desc = "A 6 Pin (or 6 dot) Mahjong tile."
 	tile_face = "p6"
 	throwforce = 0.6
 	force = 0.6
+
+/obj/item/stack/mahjong/p6/start
+	amount = 4
 
 /obj/item/stack/mahjong/p7
 	tile_name = "7 Pin"
@@ -83,6 +101,9 @@
 	throwforce = 0.7
 	force = 0.7
 
+/obj/item/stack/mahjong/p7/start
+	amount = 4
+
 /obj/item/stack/mahjong/p8
 	tile_name = "8 Pin"
 	tile_desc = "A 8 Pin (or 8 dot) Mahjong tile."
@@ -90,12 +111,18 @@
 	throwforce = 0.8
 	force = 0.8
 
+/obj/item/stack/mahjong/p8/start
+	amount = 4
+
 /obj/item/stack/mahjong/p9
 	tile_name = "9 Pin"
 	tile_desc = "A 9 Pin (or 9 dot) Mahjong tile. At least it's better than a gutterball."
 	tile_face = "p9"
 	throwforce = 0.9
 	force = 0.9
+
+/obj/item/stack/mahjong/p9/start
+	amount = 4
 
 // SOU / BAMBOO
 
@@ -106,12 +133,18 @@
 	throwforce = 0.1
 	force = 0.1
 
+/obj/item/stack/mahjong/s1/start
+	amount = 4
+
 /obj/item/stack/mahjong/s2
 	tile_name = "2 Sou"
 	tile_desc = "A 2 Sou (or 2 bamboo) Mahjong tile."
 	tile_face = "s2"
 	throwforce = 0.2
 	force = 0.2
+
+/obj/item/stack/mahjong/s2/start
+	amount = 4
 
 /obj/item/stack/mahjong/s3
 	tile_name = "3 Sou"
@@ -120,12 +153,18 @@
 	throwforce = 0.3
 	force = 0.3
 
+/obj/item/stack/mahjong/s3/start
+	amount = 4
+
 /obj/item/stack/mahjong/s4
 	tile_name = "4 Sou"
 	tile_desc = "A 4 Sou (or 4 bamboo) Mahjong tile."
 	tile_face = "s4"
 	throwforce = 0.4
 	force = 0.4
+
+/obj/item/stack/mahjong/s4/start
+	amount = 4
 
 /obj/item/stack/mahjong/s5
 	tile_name = "5 Sou"
@@ -134,12 +173,18 @@
 	throwforce = 0.5
 	force = 0.5
 
+/obj/item/stack/mahjong/s5/start
+	amount = 3
+
 /obj/item/stack/mahjong/s6
 	tile_name = "6 Sou"
 	tile_desc = "A 6 Sou (or 6 bamboo) Mahjong tile."
 	tile_face = "s6"
 	throwforce = 0.6
 	force = 0.6
+
+/obj/item/stack/mahjong/s6/start
+	amount = 4
 
 /obj/item/stack/mahjong/s7
 	tile_name = "7 Sou"
@@ -148,6 +193,9 @@
 	throwforce = 0.7
 	force = 0.7
 
+/obj/item/stack/mahjong/s7/start
+	amount = 4
+
 /obj/item/stack/mahjong/s8
 	tile_name = "8 Sou"
 	tile_desc = "A 8 Sou (or 8 bamboo) Mahjong tile. The artist decided to make a mess instead of laying them out correctly."
@@ -155,12 +203,18 @@
 	throwforce = 0.8
 	force = 0.8
 
+/obj/item/stack/mahjong/s8/start
+	amount = 4
+
 /obj/item/stack/mahjong/s9
 	tile_name = "9 Sou"
 	tile_desc = "A 9 Sou (or 9 bamboo) Mahjong tile. Reminds you of a slot machine. 99% of players quit before they win big!"
 	tile_face = "s9"
 	throwforce = 0.9
 	force = 0.9
+
+/obj/item/stack/mahjong/s9/start
+	amount = 4
 
 // MAN / CHARACTER
 
@@ -171,12 +225,18 @@
 	throwforce = 0.1
 	force = 0.1
 
+/obj/item/stack/mahjong/m1/start
+	amount = 4
+
 /obj/item/stack/mahjong/m2
 	tile_name = "2 Man"
 	tile_desc = "A 2 Man (or 2 character) Mahjong tile. Chilling in the dead wall, five tiles deep 'cause they're ura dora."
 	tile_face = "m2"
 	throwforce = 0.2
 	force = 0.2
+
+/obj/item/stack/mahjong/m2/start
+	amount = 4
 
 /obj/item/stack/mahjong/m3
 	tile_name = "3 Man"
@@ -185,12 +245,18 @@
 	throwforce = 0.3
 	force = 0.3
 
+/obj/item/stack/mahjong/m3/start
+	amount = 4
+
 /obj/item/stack/mahjong/m4
 	tile_name = "4 Man"
 	tile_desc = "A 4 Man (or 4 character) Mahjong tile. This tile is in charge of construction."
 	tile_face = "m4"
 	throwforce = 0.4
 	force = 0.4
+
+/obj/item/stack/mahjong/m4/start
+	amount = 4
 
 /obj/item/stack/mahjong/m5
 	tile_name = "5 Man"
@@ -199,12 +265,18 @@
 	throwforce = 0.5
 	force = 0.5
 
+/obj/item/stack/mahjong/m5/start
+	amount = 3
+
 /obj/item/stack/mahjong/m6
 	tile_name = "6 Man"
 	tile_desc = "A 6 Man (or 6 character) Mahjong tile."
 	tile_face = "m6"
 	throwforce = 0.6
 	force = 0.6
+
+/obj/item/stack/mahjong/m6/start
+	amount = 4
 
 /obj/item/stack/mahjong/m7
 	tile_name = "7 Man"
@@ -213,6 +285,9 @@
 	throwforce = 0.7
 	force = 0.7
 
+/obj/item/stack/mahjong/m7/start
+	amount = 4
+
 /obj/item/stack/mahjong/m8
 	tile_name = "8 Man"
 	tile_desc = "A 8 Man (or 8 character) Mahjong tile."
@@ -220,12 +295,18 @@
 	throwforce = 0.8
 	force = 0.8
 
+/obj/item/stack/mahjong/m8/start
+	amount = 4
+
 /obj/item/stack/mahjong/m9
 	tile_name = "9 Man"
 	tile_desc = "A 9 Man (or 9 character) Mahjong tile."
 	tile_face = "m9"
 	throwforce = 0.9
 	force = 0.9
+
+/obj/item/stack/mahjong/m9/start
+	amount = 4
 
 // REDS
 
@@ -257,12 +338,18 @@
 	throwforce = 1
 	force = 1
 
+/obj/item/stack/mahjong/we/start
+	amount = 4
+
 /obj/item/stack/mahjong/ws
 	tile_name = "\improper South Wind"
 	tile_desc = "A South Wind Mahjong tile."
 	tile_face = "we"
 	throwforce = 1
 	force = 1
+
+/obj/item/stack/mahjong/ws/start
+	amount = 4
 
 /obj/item/stack/mahjong/ww
 	tile_name = "\improper West Wind"
@@ -271,12 +358,18 @@
 	throwforce = 1
 	force = 1
 
+/obj/item/stack/mahjong/ww/start
+	amount = 4
+
 /obj/item/stack/mahjong/wn
 	tile_name = "\improper North Wind"
 	tile_desc = "A North Wind Mahjong tile."
 	tile_face = "we"
 	throwforce = 1
 	force = 1
+
+/obj/item/stack/mahjong/wn/start
+	amount = 4
 
 // DRAGONS
 
@@ -287,6 +380,9 @@
 	throwforce = 2
 	force = 2
 
+/obj/item/stack/mahjong/dw/start
+	amount = 4
+
 /obj/item/stack/mahjong/dg
 	tile_name = "\improper Green Dragon"
 	tile_desc = "A Green Dragon Mahjong tile. Legends of its power have been told by 'MightyE' for decades..."
@@ -294,12 +390,18 @@
 	throwforce = 2
 	force = 2
 
+/obj/item/stack/mahjong/dg/start
+	amount = 4
+
 /obj/item/stack/mahjong/dr
 	tile_name = "\improper Red Dragon"
 	tile_desc = "A Red Dragon Mahjong tile. Gambling? I'm in!"
 	tile_face = "dr"
 	throwforce = 2
 	force = 2
+
+/obj/item/stack/mahjong/dr/start
+	amount = 4
 
 // tile case
 
@@ -309,42 +411,40 @@
 	storage_type = /datum/storage/mahjong
 
 /obj/item/storage/briefcase/mahjong/PopulateContents()
-	for(var/x in 1 to 4)
-		new /obj/item/stack/mahjong/p1(src)
-		new /obj/item/stack/mahjong/p2(src)
-		new /obj/item/stack/mahjong/p3(src)
-		new /obj/item/stack/mahjong/p4(src)
-		new /obj/item/stack/mahjong/p6(src)
-		new /obj/item/stack/mahjong/p7(src)
-		new /obj/item/stack/mahjong/p8(src)
-		new /obj/item/stack/mahjong/p9(src)
-		new /obj/item/stack/mahjong/s1(src)
-		new /obj/item/stack/mahjong/s2(src)
-		new /obj/item/stack/mahjong/s3(src)
-		new /obj/item/stack/mahjong/s4(src)
-		new /obj/item/stack/mahjong/s6(src)
-		new /obj/item/stack/mahjong/s7(src)
-		new /obj/item/stack/mahjong/s8(src)
-		new /obj/item/stack/mahjong/s9(src)
-		new /obj/item/stack/mahjong/m1(src)
-		new /obj/item/stack/mahjong/m2(src)
-		new /obj/item/stack/mahjong/m3(src)
-		new /obj/item/stack/mahjong/m4(src)
-		new /obj/item/stack/mahjong/m6(src)
-		new /obj/item/stack/mahjong/m7(src)
-		new /obj/item/stack/mahjong/m8(src)
-		new /obj/item/stack/mahjong/m9(src)
-		new /obj/item/stack/mahjong/we(src)
-		new /obj/item/stack/mahjong/ws(src)
-		new /obj/item/stack/mahjong/ww(src)
-		new /obj/item/stack/mahjong/wn(src)
-		new /obj/item/stack/mahjong/dw(src)
-		new /obj/item/stack/mahjong/dg(src)
-		new /obj/item/stack/mahjong/dr(src)
-	for(var/x in 1 to 3)
-		new /obj/item/stack/mahjong/p5(src)
-		new /obj/item/stack/mahjong/s5(src)
-		new /obj/item/stack/mahjong/m5(src)
+	new /obj/item/stack/mahjong/p1/start(src)
+	new /obj/item/stack/mahjong/p2/start(src)
+	new /obj/item/stack/mahjong/p3/start(src)
+	new /obj/item/stack/mahjong/p4/start(src)
+	new /obj/item/stack/mahjong/p6/start(src)
+	new /obj/item/stack/mahjong/p7/start(src)
+	new /obj/item/stack/mahjong/p8/start(src)
+	new /obj/item/stack/mahjong/p9/start(src)
+	new /obj/item/stack/mahjong/s1/start(src)
+	new /obj/item/stack/mahjong/s2/start(src)
+	new /obj/item/stack/mahjong/s3/start(src)
+	new /obj/item/stack/mahjong/s4/start(src)
+	new /obj/item/stack/mahjong/s6/start(src)
+	new /obj/item/stack/mahjong/s7/start(src)
+	new /obj/item/stack/mahjong/s8/start(src)
+	new /obj/item/stack/mahjong/s9/start(src)
+	new /obj/item/stack/mahjong/m1/start(src)
+	new /obj/item/stack/mahjong/m2/start(src)
+	new /obj/item/stack/mahjong/m3/start(src)
+	new /obj/item/stack/mahjong/m4/start(src)
+	new /obj/item/stack/mahjong/m6/start(src)
+	new /obj/item/stack/mahjong/m7/start(src)
+	new /obj/item/stack/mahjong/m8/start(src)
+	new /obj/item/stack/mahjong/m9/start(src)
+	new /obj/item/stack/mahjong/we/start(src)
+	new /obj/item/stack/mahjong/ws/start(src)
+	new /obj/item/stack/mahjong/ww/start(src)
+	new /obj/item/stack/mahjong/wn/start(src)
+	new /obj/item/stack/mahjong/dw/start(src)
+	new /obj/item/stack/mahjong/dg/start(src)
+	new /obj/item/stack/mahjong/dr/start(src)
+	new /obj/item/stack/mahjong/p5/start(src)
+	new /obj/item/stack/mahjong/s5/start(src)
+	new /obj/item/stack/mahjong/m5/start(src)
 	new /obj/item/stack/mahjong/red/p5(src)
 	new /obj/item/stack/mahjong/red/s5(src)
 	new /obj/item/stack/mahjong/red/m5(src)
@@ -376,7 +476,11 @@
 	. = ..()
 	. += span_notice("You think you can reveal your tiles with Alt-Right-click.")
 
-/obj/item/storage/fancy/mahjong_rack/click_alt(mob/user)
+/obj/item/storage/fancy/mahjong_rack/update_icon_state()
+	icon_state = "[base_icon_state][contents.len]"
+	return ..()
+
+/obj/item/storage/fancy/mahjong_rack/click_alt_secondary(mob/user)
 	user.visible_message(span_notice("[user] flips the tile rack, revealing the tiles:"))
 	user.visible_message(contents[1])
 	// how do you read contents and then print it to chat
